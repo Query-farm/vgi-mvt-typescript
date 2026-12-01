@@ -5,8 +5,8 @@
     "": {
       "dependencies": {
         "@query-farm/apache-arrow": "^21.1.1",
-        "@query-farm/vgi": "~0.50.0",
-        "@query-farm/vgi-rpc": "^0.29.7",
+        "@query-farm/vgi": "~0.52.3",
+        "@query-farm/vgi-rpc": "^0.30.3",
         "polygon-clipping": "0.15.7",
       },
       "devDependencies": {
@@ -46,11 +46,11 @@
 
     "@query-farm/apache-arrow": ["@query-farm/apache-arrow@21.1.1", "", { "dependencies": { "@swc/helpers": "^0.5.11", "@types/command-line-args": "^5.2.3", "@types/command-line-usage": "^5.0.4", "@types/node": "^25.2.0", "command-line-args": "^6.0.1", "command-line-usage": "^7.0.1", "flatbuffers": "^25.1.24", "json-with-bigint": "^3.5.3", "tslib": "^2.6.2" }, "bin": { "arrow2csv": "bin/arrow2csv.js" } }, "sha512-MDACnRrvC4aGes+rGZ/UsNidtW+WX0UN4wqijQ3vsGlKSVvee1kkXjGci8RQqzF4WXY0nJfteGRVqkrGIEXSbw=="],
 
-    "@query-farm/flechette": ["@query-farm/flechette@2.7.1", "", { "dependencies": { "@uwdata/wk-geojson": "^0.0.1" } }, "sha512-TL+u+0598AnFGlFteLCqaGsMpmymyMzgwGAgAsr9ZuTx/3lmG8I8M9gZfrnULGXXNWKPQ/u9MQTgISC2dJW0SA=="],
+    "@query-farm/flechette": ["@query-farm/flechette@2.7.2", "", { "dependencies": { "@uwdata/wk-geojson": "^0.0.1" } }, "sha512-ZsXFDpNj4KVOUsm7rI3c90t6xfqkpV7VlF+izdjzRGoWuVnApw9goKFnDXHJNfqcafyE2zb2DWaTumrGFwAhHQ=="],
 
-    "@query-farm/vgi": ["@query-farm/vgi@0.50.0", "", { "dependencies": { "@noble/ciphers": "^2.3.0", "@query-farm/flechette": "^2.7.1" }, "peerDependencies": { "@query-farm/apache-arrow": "^21.1.1", "@query-farm/vgi-rpc": "^0.29.7" } }, "sha512-PT1+nTmuYgdlkIlnfpqWyySWIDlcTDlGK+tk04MlUU5txEC/bIokMwJw0IISYoErYaOJa2F8vQuf5y8JkUA9Pw=="],
+    "@query-farm/vgi": ["@query-farm/vgi@0.52.4", "", { "dependencies": { "@noble/ciphers": "^2.3.0", "@query-farm/flechette": "^2.7.2", "jose": "^6.2.0" }, "peerDependencies": { "@aws-sdk/client-s3": ">=3.0.0", "@aws-sdk/s3-request-presigner": ">=3.0.0", "@google-cloud/storage": ">=7.0.0", "@query-farm/apache-arrow": "^21.1.1", "@query-farm/vgi-rpc": "^0.30.3" }, "optionalPeers": ["@aws-sdk/client-s3", "@aws-sdk/s3-request-presigner", "@google-cloud/storage"] }, "sha512-Cxyw2CwgZwl0pI04v14rDol9d5KfHXNUfWJQdO8dEi7IkSwyUz5rjFa0oj3h3QH21J5ac2hQ6yMZNKP+It7eug=="],
 
-    "@query-farm/vgi-rpc": ["@query-farm/vgi-rpc@0.29.7", "", { "dependencies": { "@noble/ciphers": "^2.2.0", "@query-farm/apache-arrow": "^21.1.1", "@query-farm/flechette": "^2.7.1", "fzstd": "^0.1.1", "oauth4webapi": "^3.8.6" }, "peerDependencies": { "@aws-sdk/client-s3": ">=3.0.0", "@aws-sdk/s3-request-presigner": ">=3.0.0", "@google-cloud/storage": ">=7.0.0", "@momics/iroh-http-node": ">=0.6.2 <1", "@number0/iroh": ">=1.1.0 <2", "@opentelemetry/api": ">=1.4.0" }, "optionalPeers": ["@aws-sdk/client-s3", "@aws-sdk/s3-request-presigner", "@google-cloud/storage", "@momics/iroh-http-node", "@number0/iroh", "@opentelemetry/api"] }, "sha512-leFlMh6uvEhH5DJ2HGVNKxeYsmI3zeFLJVyYIxwNDcRdjzcBje6NYu0ptuP6gE+eUawjM2iAsTGOScGg3wX/9g=="],
+    "@query-farm/vgi-rpc": ["@query-farm/vgi-rpc@0.30.3", "", { "dependencies": { "@noble/ciphers": "^2.2.0", "@query-farm/apache-arrow": "^21.1.1", "@query-farm/flechette": "^2.7.2", "fzstd": "^0.1.1", "oauth4webapi": "^3.8.6" }, "peerDependencies": { "@aws-sdk/client-s3": ">=3.0.0", "@aws-sdk/s3-request-presigner": ">=3.0.0", "@google-cloud/storage": ">=7.0.0", "@momics/iroh-http-node": ">=0.6.2 <1", "@number0/iroh": ">=1.1.0 <2", "@opentelemetry/api": ">=1.4.0" }, "optionalPeers": ["@aws-sdk/client-s3", "@aws-sdk/s3-request-presigner", "@google-cloud/storage", "@momics/iroh-http-node", "@number0/iroh", "@opentelemetry/api"] }, "sha512-+r8WHaw2kCNdMS8Z5+ohkh7BP/LdtvWry+tlT81TAXrdLcmejtEexUpM99k0AT/zALtVnb5b5rwpHtguWi4Vrw=="],
 
     "@swc/helpers": ["@swc/helpers@0.5.24", "", {}, "sha512-6tcXo4kA8HgGO7AVmawB57RYi/piBPYVHVcO6dXjX+SZw8GoHmi262sp4v2Ha2kNP9Cx84qei27yT+fjS1lxgg=="],
 
@@ -115,6 +115,8 @@
     "has-symbols": ["has-symbols@1.1.0", "", {}, "sha512-1cDNdwJ2Jaohmb3sg4OmKaMBwuC48sYni5HUw2DvsC8LjGTLK9h+eb1X6RyuOHe4hT0ULCW68iomhjUoKUqlPQ=="],
 
     "hasown": ["hasown@2.0.4", "", { "dependencies": { "function-bind": "^1.1.2" } }, "sha512-T2UbfbBEF32wiepXIsMlTW9+dDYC6wMh/t/vYA4tuOMKqWz/n3vr1NFSxQiyP+zk2mXsoMA/i/7qV6LKut1t1A=="],
+
+    "jose": ["jose@6.2.19", "", {}, "sha512-NnThKzdK4dJTUQOBoMB0bF3Xmw4EtbFTo4xzeLaoBwcuOdBVDQcKB3/86DUTWjVMXkZOdaqZVo2OU6DllhS+9Q=="],
 
     "json-bignum": ["json-bignum@0.0.3", "", {}, "sha512-2WHyXj3OfHSgNyuzDbSxI1w2jgw5gkWSWhS7Qg4bWXx1nLk3jnbwfUeS0PSba3IzpTUWdHxBieELUzXRjQB2zg=="],
 
