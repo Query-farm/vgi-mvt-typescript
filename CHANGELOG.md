@@ -1,6 +1,6 @@
 # Changelog
 
-## Unreleased
+## 0.1.1 (2026-12-01)
 
 - Protocol vgi.v3 3.4: `@query-farm/vgi` ~0.50.0 → ~0.52.3, `@query-farm/vgi-rpc` ^0.29.7 → ^0.30.3,
   Haybarn 2.0.0rc11 → 2.0.1rc3 for tests (the released vgi extension rejects 3.3 workers).
